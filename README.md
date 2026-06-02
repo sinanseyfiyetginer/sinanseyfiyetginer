@@ -10,12 +10,12 @@ assistants like ChatGPT, Claude, and Gemini (Generative Engine Optimization).
 - 🌍 Background in import/export & international trade — now taking brands
      from Turkey to global markets
 - 🧰 Working with LLM systems, Claude Code, Python, and AI-driven workflows
-- 🌱 Currently building e-commerce's, a global all brand
-
+- 🌱 🌱 Partnering with brands across multiple sectors to scale globally with AI
+- 
 #### 📌 Featured Project
 **[Geo-Denetim-Araci](https://github.com/sinanseyfiyetginer/Geo-Denetim-Araci)**
 Open-source SEO & GEO audit tool — analyzes how websites appear to AI engines.
 
 #### 📫 Connect
-- LinkedIn: [https://www.linkedin.com/in/sinanseyfiyetginer/]
-- Email: [info@sinanseyfiyetginer.com.tr]
+- LinkedIn: https://www.linkedin.com/in/sinanseyfiyetginer/
+- Email: info@sinanseyfiyetginer.com.tr
