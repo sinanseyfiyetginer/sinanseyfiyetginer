@@ -11,7 +11,7 @@ assistants like ChatGPT, Claude, and Gemini (Generative Engine Optimization).
      from Turkey to global markets
 - 🧰 Working with LLM systems, Claude Code, Python, and AI-driven workflows
 - 🌱 🌱 Partnering with brands across multiple sectors to scale globally with AI
-- 
+  
 #### 📌 Featured Project
 **[Geo-Denetim-Araci](https://github.com/sinanseyfiyetginer/Geo-Denetim-Araci)**
 Open-source SEO & GEO audit tool — analyzes how websites appear to AI engines.
