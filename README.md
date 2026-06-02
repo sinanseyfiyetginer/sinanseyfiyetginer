@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Sinan Seyfi Yetginer 👋
 
-<!--
-**sinanseyfiyetginer/sinanseyfiyetginer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI-driven Systems & GEO/SEO Specialist · International Trade & E-Commerce**
 
-Here are some ideas to get you started:
+I build modern, scalable systems at the intersection of technology and global
+trade — helping brands become visible not just on Google, but inside AI
+assistants like ChatGPT, Claude, and Gemini (Generative Engine Optimization).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Building AI-powered automation, content systems, and SEO/GEO tools
+- 🌍 Background in import/export & international trade — now taking brands
+     from Turkey to global markets
+- 🧰 Working with LLM systems, Claude Code, Python, and AI-driven workflows
+- 🌱 Currently building e-commerce's, a global all brand
+
+#### 📌 Featured Project
+**[Geo-Denetim-Araci](https://github.com/sinanseyfiyetginer/Geo-Denetim-Araci)**
+Open-source SEO & GEO audit tool — analyzes how websites appear to AI engines.
+
+#### 📫 Connect
+- LinkedIn: [https://www.linkedin.com/in/sinanseyfiyetginer/]
+- Email: [info@sinanseyfiyetginer.com.tr]
