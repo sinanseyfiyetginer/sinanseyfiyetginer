@@ -1,21 +1,65 @@
-### Hi, I'm Sinan Seyfi Yetginer 👋
+# Hi, I'm Sinan Seyfi Yetginer 👋
 
-**AI-driven Systems & GEO/SEO Specialist · International Trade & E-Commerce**
+## AI Visibility Strategist · GEO Consultant · AI SEO Specialist · Digital Commerce Educator
 
-I build modern, scalable systems at the intersection of technology and global
-trade — helping brands become visible not just on Google, but inside AI
-assistants like ChatGPT, Claude, and Gemini (Generative Engine Optimization).
+I build AI-ready digital systems that help brands become discoverable by Large Language Models (LLMs) such as ChatGPT, Claude, Gemini and future AI search platforms.
 
-- 🔭 Building AI-powered automation, content systems, and SEO/GEO tools
-- 🌍 Background in import/export & international trade — now taking brands
-     from Turkey to global markets
-- 🧰 Working with LLM systems, Claude Code, Python, and AI-driven workflows
-- 🌱 🌱 Partnering with brands across multiple sectors to scale globally with AI
-  
-#### 📌 Featured Project
-**[Geo-Denetim-Araci](https://github.com/sinanseyfiyetginer/Geo-Denetim-Araci)**
-Open-source SEO & GEO audit tool — analyzes how websites appear to AI engines.
+My work combines AI search optimization, content architecture, automation and digital commerce into scalable solutions.
 
-#### 📫 Connect
-- LinkedIn: https://www.linkedin.com/in/sinanseyfiyetginer/
-- Email: info@sinanseyfiyetginer.com.tr
+---
+
+## 🚀 What I'm Working On
+
+- 🤖 AI Visibility Strategy
+- 🌍 Generative Engine Optimization (GEO)
+- 🔎 AI SEO & Answer Engine Optimization (AEO)
+- 🧠 LLM Content Architecture
+- 🏷️ Entity SEO & Knowledge Graph Optimization
+- 📄 llms.txt Implementation
+- ⚡ Claude Code & AI Automation
+- 🐍 Python for AI Workflows
+- 📊 AI Visibility Monitoring & Reporting
+
+---
+
+## 🌐 Digital Commerce
+
+I also help businesses grow across global marketplaces.
+
+**Experience with**
+
+- Amazon
+- Etsy
+- eBay
+- Shopify
+- Trendyol
+- International E-commerce
+
+---
+
+## 🛠 Current Projects
+
+### 🔹 GEO Audit Tool
+
+An open-source GEO & AI SEO auditing tool that analyzes how websites are understood by AI systems and provides actionable optimization recommendations.
+
+---
+
+## 📚 Currently Learning
+
+- AI Search Ecosystem
+- Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- Knowledge Graph Engineering
+- MCP Servers
+- AI Automation Pipelines
+
+---
+
+## 🤝 Let's Connect
+
+🌐 https://sinanseyfiyetginer.com.tr
+
+💼 https://linkedin.com/in/sinanseyfiyetginer
+
+📧 info@sinanseyfiyetginer.com.tr
